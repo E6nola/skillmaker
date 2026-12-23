@@ -1,5 +1,8 @@
 # skillmaker
 
+![skillmaker preview](assets/preview.png)
+
+
 An **interview-first** agent skill for designing new `SKILL.md` skills from messy ideas, buzzwords, or half-formed automation wishes.
 
 Instead of letting an AI guess what you meant and dump a bloated skill file, `skillmaker`:
